@@ -1,4 +1,4 @@
-Welcome to the Pizzaria-do-Galego- wiki!
+Bem-vindos à wiki da Pizzaria do Galego!
 
 # Projeto Pizzaria do Galego
 O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
