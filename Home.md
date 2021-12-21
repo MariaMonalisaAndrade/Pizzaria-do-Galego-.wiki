@@ -8,5 +8,5 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 | ---- | ------ | ------- |
 | Maria Monalisa | Gerente de Projeto | Visão Geral do Produto |
 | Raí de Sousa | Desenvolvedor | Histórias de Usuário |
-| Mariana Lima | Desenvolvedor | Introdução |
-| Lívia Maria | Desenvolvedor | Posição |
+| Mariana Lima | Coach | Introdução |
+| Lívia Maria | Analista de Teste | Posição |
