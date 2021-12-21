@@ -7,6 +7,23 @@ O propósito desse projeto é dar um melhor controle para a Pizzaria do Galego, 
 # Posição 
 ## Oportunidade
 ## Instrução do problema
+|**O problema**|Avaliação da pizzaria|
+|--------------|---------------------|
+|**O que afeta**|Na procura de novos clientes|
+|**Impacto**|Sem novos clientes buscando produtos|
+|**Uma boa solução seria**|Espaço para que os clientes possam avaliar o produto|
+
+|**O problema**|Reclamação das entregas|
+|--------------|-----------------------|
+|**O que afeta**|Na boa relação com o cliente|
+|**Impacto**|Perdas de clientes|
+|**Uma boa solução seria**|Informar ao cliente um prazo para entrega, e um chat para conversa entre entregador e cliente| 
+
+|**O problema**|Problema de gerenciamento das vendas|
+|--------------|------------------------------------|
+|**O que afeta**|No financeiro da pizzaria|
+|**Impacto**|Perda de lucro|
+|**Uma boa solução seria**|Criação de um espaço para que os funcionários coloquem a renda da pizzaria, para poder dividir melhor as despesas|
 ## Instrução de posição do produto
 
 # Visão geral do Produto 
