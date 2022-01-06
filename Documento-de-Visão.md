@@ -35,4 +35,4 @@ O produto irá fornecer espaços onde o cliente pode escolher o tamanho de sua p
 ## Avaliação dos Pedidos  
 O produto irá fornecer um espaço para que os clientes possam por suas avaliações sobre os seus pedidos, sobre o atendimento e sobre a entrega, podendo dar uma nota de até 5 estrelas e escrever sua opinião. Essas avaliações também serão vistas pelo funcionário da pizzaria. 
 ## Visualizar os Pedidos 
-O produto irá fornecer um espaço, antes de finalizar o seu pedido, para verificar se o seu pedido foi realizado de acordo com a vontade do cliente. Se o consumidor desejar, o produto também fornecerá um espaço para que o cliente possa visualizar seu pedido quantas vezes quiser. 
+O produto irá fornecer um espaço, antes de finalizar o seu pedido, para verificar se o seu pedido foi realizado de acordo com a vontade do cliente. Se o consumidor desejar, o produto também fornecerá um espaço para que o cliente possa visualizar seu pedido novamente.  
