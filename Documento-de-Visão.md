@@ -2,7 +2,7 @@
 ## Propósito
 O objetivo desse documento é ter um melhor controle das características para entregar uma boa solução para a Pizzaria do Galego, melhorando a qualidade de seu serviço.
 ## Escopo
-O propósito desse projeto é dar um melhor controle para a Pizzaria do Galego, proporcionando uma melhor organização.
+Criação de um sistema que permite dar um controle para a Pizzaria do Galego por meio de um aplicativo para o cliente realizar pedidos online, a solução não inclui pagamentos online e não inclui acompanhamento das entregas em tempo real.
 
 # Posição 
 ## Oportunidade
