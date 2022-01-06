@@ -29,7 +29,10 @@ O propósito desse projeto é dar um melhor controle para a Pizzaria do Galego, 
 # Visão geral do Produto 
 ## Perspectiva do Produto
 O sistema irá oferecer uma maneira eficiente de controlar...
-# Recursos do produto
-1. Inclusão de um espaço onde os clientes possam informar suas avaliações sobre a pizzaria.
-2. Informar ao cliente o prazo para entrega e um chat para conversa entre entregador e cliente.
-3. Criação de um espaço onde os funcionários devem informar as vendas feitas. 
+# Recursos do produto 
+## Executar os Pedidos dos Clientes 
+O produto irá fornecer espaços onde o cliente pode escolher o tamanho de sua pizza, o sabor e, caso queira, um acompanhamento (Refrigerante ou Suco). Caso o cliente escolha um acompanhamento, o produto irá fornecer um espaço para escolher o tamanho e o sabor. 
+## Avaliação dos Pedidos  
+O produto irá fornecer um espaço para que os clientes possam por suas avaliações sobre os seus pedidos, sobre o atendimento e sobre a entrega, podendo dar uma nota de até 5 estrelas e escrever sua opinião. Essas avaliações também serão vistas pelo funcionário da pizzaria. 
+## Visualizar os Pedidos 
+O produto irá fornecer um espaço, antes de finalizar o seu pedido, para verificar se o seu pedido foi realizado de acordo com a vontade do cliente. Se o consumidor desejar, o produto também fornecerá um espaço para que o cliente possa visualizar seu pedido quantas vezes quiser. 
