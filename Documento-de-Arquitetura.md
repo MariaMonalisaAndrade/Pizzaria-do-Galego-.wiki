@@ -6,3 +6,4 @@ Este artefato documenta a arquitetura que será implementada no software, mostra
 # Visão dos Casos de Uso 
 # Visão Lógica 
 ## Classes 
+https://drive.google.com/file/d/1DXpgDWM2i13Pg0tlBT80NqkwBT94OhvY/view?usp=sharing
