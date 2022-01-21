@@ -7,4 +7,4 @@ Este artefato documenta a arquitetura que será implementada no software, mostra
  https://docs.google.com/document/d/18NDpYWPCJWLpH5AzErdoC8xcijNMXdY3zAxyM_jU6Uo/edit?usp=sharing
 # Visão Lógica 
 ## Classes 
-https://drive.google.com/file/d/1DXpgDWM2i13Pg0tlBT80NqkwBT94OhvY/view?usp=sharing
+https://drive.google.com/file/d/1Mmm5X_sKrgZvmpJofDD_-xTruZKETcEx/view?usp=sharing
